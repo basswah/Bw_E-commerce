@@ -1,0 +1,46 @@
+.navbar {
+  width: 100%;
+  background-color: var(--main-color);
+  color: var(--second-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 20px;
+}
+.navbar-logo  {
+  font-size: 29px;
+  cursor: pointer;
+  transition: 0.4;
+  margin: 0 60px;
+}
+
+.navbar-logo a {
+  color: var(--second-color);
+}
+.navbar-logo:hover {
+  transform: scale(1.2);
+}
+.social-media {
+  margin: 0 50px;
+  display: flex;
+  gap: 7px;
+  font-size: 20px;
+}
+.social-media-icon {
+  cursor: pointer;
+  transition: 0.2s;
+}
+.social-media-icon:hover {
+  transform: scale(1.2);
+}
+.navbar-options {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.navbar_drop-down {
+  display: flex;
+  gap: 20px;
+}

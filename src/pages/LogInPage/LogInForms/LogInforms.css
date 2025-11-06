@@ -1,0 +1,43 @@
+.LogInForms {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.LogInForms input {
+  width: 100%;
+  height: 50px;
+  font-size: 1.5vw;
+  outline: none;
+  border: 1px solid #a7a6a6;
+  padding: 0 10px;
+  border-radius: 8px;
+}
+
+.LogInForms input:focus {
+  outline: 5px solid rgb(17, 112, 255, 0.5);
+}
+
+.error-form {
+  outline: 5px solid rgba(255, 17, 17, 0.5) !important;
+  background-color: rgba(255, 17, 17, 0.1);
+}
+
+.LogInForms p {
+  color: red;
+}
+
+.LogInForms button {
+  background-color: #0d6efd;
+  color: #fff;
+  padding: 15px 0;
+  border-radius: 8px;
+  font-size: 1.7vw;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.LogInForms button:hover {
+  background-color: #0b5eda;
+}

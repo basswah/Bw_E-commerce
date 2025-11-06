@@ -1,0 +1,213 @@
+.grid-view {
+  width: 350px;
+  height: 400px;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--second-color);
+  margin: 20px 0;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px,
+    rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+}
+
+.grid-view img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.grid-view:hover {
+  img {
+    transform: scale(1.2);
+  }
+}
+
+.pro-icons {
+  color: var(--third-color);
+  position: absolute;
+  right: 20px;
+  top: 30px;
+  font-size: 2.2vw;
+  display: none;
+  cursor: pointer;
+  z-index: 100;
+}
+
+.pro-show-item {
+  color: var(--third-color) !important;
+}
+
+.pro-show-item,
+.pro-love {
+  opacity: 60%;
+}
+
+.grid-view:hover {
+  .pro-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+
+.pro-show-item:hover,
+.pro-love:hover {
+  opacity: 100%;
+}
+
+.grid-view .pro-sale {
+  background-color: var(--third-color);
+  width: fit-content;
+  padding: 6px 10px;
+  margin: 15px;
+  color: var(--text-color);
+  border-radius: 8px;
+}
+
+.grid-view .pro-proudect-title {
+  margin: 15px;
+  font-size: 2vw;
+  color: var(--text-color);
+}
+
+.grid-view .pro-stars {
+  color: gold;
+  margin: 0 15px;
+}
+
+.grid-view .pro-price {
+  display: flex;
+  gap: 2px;
+  color: var(--third-color);
+  font-weight: 600;
+  align-items: center;
+}
+.grid-view .pro-price-addToCart {
+  display: flex;
+  margin: 15px;
+  padding-bottom: 30px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.grid-view .pro-price .pro-offer {
+  color: var(--text-color);
+  font-weight: 300;
+  text-decoration: line-through;
+}
+
+.grid-view .pro-add-to-cart {
+  border: 2px solid var(--third-color);
+  padding: 2px;
+  color: var(--third-color);
+  cursor: pointer;
+}
+
+/* -------------------------------------------- */
+
+.list-view {
+  width: 60vw;
+  margin: 10px 20px;
+  overflow: hidden;
+  background-color: var(--second-color);
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px,
+    rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+}
+
+.list-view img {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.list-view:hover {
+  img {
+    transform: scale(1.1);
+  }
+}
+
+.list-view .pro-icons {
+  color: var(--third-color);
+  position: absolute;
+  right: 20px;
+  top: 30px;
+  font-size: 2.2vw;
+  display: none;
+  cursor: pointer;
+}
+
+.pro-show-item,
+.pro-love {
+  opacity: 60%;
+}
+
+.pro-card-proudect:hover {
+  .pro-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    z-index: 100;
+  }
+}
+
+.pro-show-item:hover,
+.pro-love:hover {
+  opacity: 100%;
+}
+
+.list-view .pro-sale {
+  background-color: var(--third-color);
+  position: absolute;
+  top: 1%;
+  left: 1%;
+  width: fit-content;
+  padding: 6px 10px;
+  margin: 15px;
+  color: var(--text-color);
+  border-radius: 8px;
+}
+
+.list-view .pro-proudect-title {
+  margin: 15px;
+  font-size: 2vw;
+  color: var(--text-color);
+}
+
+.list-view .pro-stars {
+  color: gold;
+  font-size: 2vw;
+  margin: 0 15px;
+}
+
+.list-view .pro-price {
+  display: flex;
+  gap: 2px;
+  color: var(--third-color);
+  font-weight: 600;
+  align-items: center;
+}
+.list-view .pro-price-addToCart {
+  display: flex;
+  margin: 15px;
+  padding-bottom: 30px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.list-view .pro-price .pro-offer {
+  color: var(--text-color);
+  font-weight: 300;
+  text-decoration: line-through;
+}
+
+.list-view .pro-add-to-cart {
+  border: 2px solid var(--third-color);
+  padding: 2px;
+  color: var(--third-color);
+  cursor: pointer;
+}

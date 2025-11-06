@@ -1,0 +1,48 @@
+.log-in-page {
+  background-image: url(./LoginBg.jpg);
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.log-in-page-box {
+  width: 70%;
+  height: 80%;
+  background-color: #fff;
+  display: flex;
+}
+
+.log-in-page-img {
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #edf4f4;
+}
+
+.log-in-page-img img {
+  width: 80%;
+}
+
+.log-in-page-header {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2%;
+}
+
+.log-in-page-forms {
+  width: 50%;
+}
+
+.log-in-page-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}

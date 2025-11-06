@@ -1,0 +1,52 @@
+.cart-items {
+  border: 1px solid rgb(0, 0, 0, 0.1);
+  height: 150px;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+.item-action {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.1vh;
+}
+
+.add-item,
+.remove-item {
+  cursor: pointer;
+}
+
+.add-item {
+  color: #d23f57;
+}
+
+.item-info {
+  display: flex;
+  align-items: center;
+}
+
+.item-info .name {
+  font-size: 1.2vw;
+  font-weight: 700;
+}
+
+.item-info .item-price {
+  color: #d23f57;
+}
+
+.item-info img {
+  width: 60%;
+  height: fit-content;
+}
+
+.item-delet {
+  padding: 0 10px;
+  color: #d23f57;
+  cursor: pointer;
+}

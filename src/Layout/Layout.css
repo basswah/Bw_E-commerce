@@ -1,0 +1,41 @@
+.light-mode{
+  --main-color: #2b3445;
+  --second-color: #ffffff;
+  --third-color: #d23f57;
+  --blue: #024caa;
+  --text-color: #000;
+  --background-color:#eae9e9;
+}
+
+
+.dark-mode {
+  --main-color: #7a987c;
+  --second-color: #1f1f1f;
+  --third-color: #ffd12e;
+  --blue: #024caa;
+  --text-color : #fff;
+  --background-color:#3f3f3f;
+}
+ /* .light-mode{
+  --main-color: #2b3445;
+  --second-color: #ffffff;
+  --third-color: #d23f57;
+  --blue: #024caa;
+  --text-color: #000;
+  --background-color:#d5d5d5;
+}
+
+
+.dark-mode {
+  --main-color: #7a987c;
+  --second-color: #1f1f1f;
+  --third-color: #ffd12e;
+  --blue: #024caa;
+  --text-color : #fff;
+  --background-color:#2b2a2a;
+} */
+
+
+
+
+

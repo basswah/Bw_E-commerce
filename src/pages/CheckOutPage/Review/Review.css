@@ -1,0 +1,93 @@
+/* src/pages/CheckoutPage/Steps/CheckoutPage.css (إضافات لـ StepReview) */
+
+/* === أنماط قسم المراجعة === */
+
+.review-section {
+  margin-bottom: 25px;
+  padding: 15px;
+  border: 1px solid var(--border-color, #eee);
+  border-radius: 6px;
+  background-color: var(--bg-input, #fff);
+}
+
+.review-section h3 {
+  font-size: 18px;
+  color: var(--main-color, #007bff);
+  margin-bottom: 10px;
+  font-weight: 600;
+  border-bottom: 1px dashed var(--border-color, #ddd);
+  padding-bottom: 5px;
+}
+
+/* أنماط ملخص التفاصيل */
+.details-summary p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 5px 0;
+  color: var(--text-color, #333);
+}
+
+.details-summary strong {
+  color: var(--text-color-dark, #000);
+}
+
+/* أنماط العرض عند فقدان البيانات */
+.missing-data {
+  color: #e74c3c;
+  font-style: italic;
+}
+
+.missing-data .nav-link {
+  color: var(--main-color, #007bff);
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* أنماط طريقة الدفع */
+.payment-method-summary strong {
+  font-size: 16px;
+  color: var(--text-color-dark, #000);
+}
+
+.payment-note {
+  font-size: 14px;
+  color: var(--third-color, #28a745);
+  margin-right: 10px;
+}
+
+/* أنماط التعليقات */
+.comments-review .comment-text {
+  white-space: pre-wrap; /* للحفاظ على تنسيق الأسطر */
+  color: var(--text-color, #333);
+  font-size: 15px;
+}
+
+.text-muted {
+  color: var(--text-color-secondary, #999);
+}
+
+/* === زر الدفع النهائي === */
+
+.final-checkout-nav {
+  /* جعل زر الدفع النهائي على اليمين وزر العودة على اليسار */
+  justify-content: space-between;
+}
+
+.final-checkout-button {
+  /* تطبيق نفس أنماط زر المتابعة، ولكن بتأكيد أكبر */
+  background-color: var(--third-color, #28a745) !important;
+}
+
+.final-checkout-button:hover:not(:disabled) {
+  background-color: #1e7e34 !important;
+}
+
+.review-error {
+  background-color: #fcebeb;
+  color: #c0392b;
+  border: 1px solid #c0392b;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}

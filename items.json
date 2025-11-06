@@ -1,0 +1,55 @@
+{
+  "products": [
+    {
+      "id": "C1",
+      "name": "Rang Rover",
+      "brand": "Land Rover",
+      "price": 5000,
+      "prevPrice": 6000,
+      "Rate": "4.5",
+      "img": "/images/rangRover.png"
+    },
+    {
+      "id": "C2",
+      "name": "BMW X5",
+      "brand": "BMW",
+      "price": 7000,
+      "prevPrice": 8000,
+      "Rate": "4",
+      "img": "/images/bmw_x5.png"
+    },
+    {
+      "id": "C3",
+      "name": "mercedes gle",
+      "brand": "mercedes",
+      "price": 5500,
+      "prevPrice": 7000,
+      "Rate": "3.5",
+      "img": "/images/mercedes_gle.png"
+    },
+    {
+      "id": "0c77",
+      "name": " volvo 240",
+      "price": 5000,
+      "prevPrice": 7000,
+      "img": "https://m.media-amazon.com/images/I/51PNf0MW1bL._AC_SL1000_.jpg",
+      "brand": "Volvo"
+    },
+    {
+      "id": "d1d8",
+      "name": "City 2002",
+      "price": 5000,
+      "prevPrice": 6500,
+      "img": "https://stimg.cardekho.com/images/carexteriorimages/630x420/Honda/Honda-City-2000-2003/4669/1561018057509/front-left-side-47.jpg?tr=w-664",
+      "brand": "Honda"
+    },
+    {
+      "id": "4ca4",
+      "name": "Mazda 323",
+      "price": 4000,
+      "prevPrice": 6000,
+      "img": "https://ik.imagekit.io/2ero5nzbxo2/tr:di-placeholder.png,q-70,w-375,q-70/FILES/generations/ZqYJ4CDKPZootG1XzvLpqSOrAuBkrw4gYt08mvms.png?ik-sdk-version=php-2.0.0",
+      "brand": "Mazda"
+    }
+  ]
+}

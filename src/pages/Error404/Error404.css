@@ -1,0 +1,28 @@
+.Error-page {
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--background-color);
+}
+.error-text {
+  display: flex;
+  gap: 5px;
+  font-size: 1.5vw;
+  align-items: center;
+  color: var(--text-color);
+}
+
+.error-text svg {
+  font-size: 3vw;
+  color: var(--third-color);
+}
+
+.btn-back {
+  background-color: var(--third-color);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin: 10px;
+}

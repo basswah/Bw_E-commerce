@@ -1,0 +1,46 @@
+.ProductSection {
+  background-color: var(--background-color);
+  padding-bottom: 50px;
+}
+
+.title-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title-section .see-more {
+  margin: 0 40px;
+  font-weight: 600;
+}
+
+.title-section .see-more a:hover {
+  color: var(--third-color) !important;
+}
+
+.title {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  padding: 3vw;
+}
+.title h1 {
+  font-size: 2vw;
+}
+
+.title-icon {
+  color: var(--third-color);
+  font-size: 1.5vw;
+}
+
+.Product-cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 3%;
+}
+
+.Product-cards div {
+  margin-bottom: 50px;
+}

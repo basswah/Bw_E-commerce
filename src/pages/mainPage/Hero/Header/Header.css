@@ -1,0 +1,46 @@
+.header {
+  background-color: var(--second-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6%;
+}
+
+.buttons {
+  font-size: 25px;
+  display: flex;
+  gap: 20px;
+}
+
+.buttons div {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buttons div:hover {
+  background-color: #d8d8dd;
+}
+
+.cart-icon {
+  position: relative;
+}
+.number-of-cart-items {
+  position: absolute;
+  background-color: var(--third-color);
+  text-align: center;
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+  font-size: 12px;
+  right: 5px;
+  bottom: 5px;
+  color: #fff;
+}

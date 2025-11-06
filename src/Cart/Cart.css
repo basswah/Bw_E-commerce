@@ -1,0 +1,40 @@
+.cart-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin: 1rem 0;
+}
+
+.actions {
+  text-align: right;
+}
+
+.Cart-title {
+  display: flex;
+  align-items: center;
+  font-size: 1.3vw;
+  gap: 20px;
+  padding-bottom: 30px;
+}
+
+.buy-button {
+  background-color: #d23f57;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: 0.2s ease;
+}
+.buy-button:hover {
+  background-color: #a32c3e;
+}

@@ -1,0 +1,112 @@
+/* src/pages/CheckoutPage/Components/CommentSidebar.css (أو جزء من CheckoutPage.css) */
+
+/* === القسم الرئيسي لـ Comments Sidebar === */
+.comments-sidebar-container {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color, #ddd);
+}
+
+.comments-header {
+  font-size: 18px;
+  color: var(--main-color, #007bff); /* استخدام لون التمييز */
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.comments-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* === أنماط الحقل الواحد (CommentField) === */
+.comments-form .form-group {
+  margin-bottom: 0;
+}
+
+.comments-form label {
+  font-size: 14px;
+  color: var(--text-color, #555);
+  margin-bottom: 5px;
+  display: block;
+  font-weight: 600;
+}
+
+/* === حقل النص (Textarea) وعدّاد الأحرف === */
+.comment-group {
+  position: relative;
+}
+
+.comments-form textarea {
+  width: 100%;
+  padding: 10px;
+  /* زيادة المساحة في الأسفل لعداد الأحرف */
+  padding-bottom: 25px;
+  border: 1px solid var(--border-color, #ccc);
+  border-radius: 4px;
+  resize: vertical;
+  min-height: 70px;
+  background-color: var(--bg-input, #fff);
+  color: var(--text-color, #333);
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+.comments-form textarea:focus {
+  border-color: var(--main-color, #007bff);
+  outline: none;
+}
+
+.comments-form textarea.input-error {
+  border-color: #e74c3c !important;
+}
+
+.comments-form .error-message {
+  font-size: 12px;
+  color: #e74c3c;
+  margin-top: 5px;
+}
+
+/* === عدّاد الأحرف (Character Counter) === */
+.char-counter {
+  position: absolute;
+  bottom: 5px;
+  /* يتم تحديد الاتجاه عبر خاصية direction في المكون الأب */
+  left: 10px;
+  font-size: 12px;
+  color: var(--text-color-secondary, #999);
+  pointer-events: none;
+  padding: 2px 5px;
+  background: var(--bg-input, #fff);
+  border-radius: 3px;
+  /* لضمان ظهوره فوق النص في الـ textarea */
+  z-index: 10;
+}
+
+.char-counter.low-chars {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+/* === زر التحديث (Update Button) === */
+.update-comments-button {
+  padding: 10px 15px;
+  margin-top: 10px;
+  background-color: var(--third-color, #28a745);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.update-comments-button:hover:not(:disabled) {
+  background-color: #1e7e34; /* لون أغمق عند المرور */
+}
+
+.update-comments-button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}

@@ -1,0 +1,95 @@
+/* src/pages/CheckoutPage/Steps/Payment.css (أنماط CreditCard.tsx) */
+
+/* === المنطقة الحاوية لنموذج البطاقة === */
+.card-form-area {
+  margin-top: 20px;
+  padding-top: 20px;
+  /* فصل مرئي عن خيارات الدفع الأخرى */
+  border-top: 1px solid var(--border-color, #eee);
+  background-color: var(--secondary-color, #f9f9f9);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* === نموذج Formik الداخلي === */
+.credit-card-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* مسافة بين حقول النموذج */
+}
+
+/* === أنماط الصفوف المزدوجة (Expiry Date & CVV) === */
+.credit-card-form .form-row {
+  display: flex;
+  gap: 20px; /* مسافة بين حقلي التاريخ و CVV */
+}
+
+.credit-card-form .form-row .form-group {
+  flex: 1; /* لضمان أن كل حقل يأخذ نصف العرض بالتساوي */
+}
+
+/* === أنماط الحقول العامة === */
+.credit-card-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.credit-card-form label {
+  font-size: 14px;
+  color: var(--text-color-secondary, #555);
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.credit-card-form input[type="text"] {
+  padding: 10px;
+  border: 1px solid var(--border-color, #ccc);
+  border-radius: 4px;
+  background-color: var(--bg-input, #fff);
+  color: var(--text-color, #333);
+  transition: border-color 0.3s;
+  font-size: 16px;
+}
+
+.credit-card-form input:focus {
+  border-color: var(--main-color, #007bff);
+  outline: none;
+  box-shadow: 0 0 0 1px var(--main-color, #007bff);
+}
+
+.credit-card-form .input-error {
+  border-color: #e74c3c !important;
+}
+
+.credit-card-form .error-message {
+  color: #e74c3c;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* === أنماط زر الإرسال (Submit Button) === */
+
+.card-submit {
+  width: 100%; /* الزر يأخذ عرض النموذج بالكامل */
+  padding: 12px 25px;
+  margin-top: 10px;
+
+  /* استخدام نفس أنماط زر المتابعة */
+  background-color: var(--main-color, #007bff);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.card-submit:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+.card-submit:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}

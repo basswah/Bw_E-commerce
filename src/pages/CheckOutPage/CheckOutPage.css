@@ -1,0 +1,135 @@
+
+
+.checkout-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+
+.checkout-stepper {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--border-color, #ccc);
+    padding-bottom: 20px;
+}
+
+.step-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    color: var(--text-color-secondary, #999);
+}
+
+.step-number {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: var(--secondary-color, #f0f0f0);
+    color: var(--text-color, #333);
+    font-weight: bold;
+    border: 2px solid var(--border-color, #ccc);
+    transition: all 0.3s;
+}
+
+.step-item.active .step-number {
+    background-color: var(--main-color, #007bff);
+    color: white;
+    border-color: var(--main-color, #007bff);
+}
+
+.step-item.completed .step-number {
+    background-color: var(--third-color, #28a745); /* لون النجاح */
+    color: white;
+    border-color: var(--third-color, #28a745);
+}
+
+.step-item.active .step-title,
+.step-item.completed .step-title {
+    color: var(--text-color, #333);
+    font-weight: bold;
+}
+
+/* === Content Grid Styles === */
+.checkout-content-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* 2/3 للنموذج و 1/3 للملخص */
+    gap: 40px;
+    direction: rtl; /* دعم RTL */
+}
+
+/* لجعل صفحة النجاح تأخذ العرض الكامل */
+.checkout-content-grid.full-width {
+    grid-template-columns: 1fr;
+}
+
+/* === Form Panel Styles === */
+.step-form-panel {
+    background-color: var(--secondary-color);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* === Sidebar/Summary Styles === */
+.cart-summary-sidebar {
+    background-color: var(--secondary-color);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color, #ddd);
+}
+
+.total-box {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px dashed var(--border-color);
+}
+
+/* === Form General Styles === */
+.details-form .form-group {
+    margin-bottom: 15px;
+}
+
+.details-form .form-row {
+    display: flex;
+    gap: 15px;
+}
+.details-form .form-row .form-group {
+    flex-grow: 1;
+}
+
+.form-navigation {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.next-step-button, .back-button, .final-checkout-button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.next-step-button, .final-checkout-button {
+    background-color: var(--main-color, #007bff);
+    color: white;
+}
+
+.back-button {
+    background-color: var(--bg-input, #eee);
+    color: var(--text-color, #333);
+}
+
+/* ... (يمكن إضافة المزيد من الأنماط للحقول و الأزرار بنفس طريقة مشروعك) ... */

@@ -1,0 +1,40 @@
+.special_properties {
+  align-items: center;
+  background-color: var(--second-color);
+  color: var(--text-color);
+  box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.07);
+  display: flex;
+  justify-content: space-between;
+  margin: 3vw auto;
+  padding: 1vw 2vw;
+  width: 90%;
+}
+
+.special_property {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  border-right: 1px solid var(--background-color);
+  padding: 0vw 4vw;
+  margin-top: 5px;
+}
+
+.special_property:last-child {
+  border-right: none !important;
+}
+
+.special_property > :first-child {
+  width: 3vw;
+  height: 3vw;
+}
+
+.special_property h5 {
+  text-wrap: nowrap;
+  font-size: 1.4vw;
+  margin-bottom: 0;
+}
+.special_property p {
+  text-wrap: nowrap;
+  font-size: 1vw;
+}

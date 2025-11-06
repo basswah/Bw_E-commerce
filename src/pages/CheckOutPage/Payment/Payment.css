@@ -1,0 +1,71 @@
+.payment-options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  border: 2px solid var(--border-color, #eee);
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: var(--bg-input, #fff);
+  transition: all 0.3s;
+  font-weight: 500;
+}
+
+.payment-option:hover {
+  border-color: var(--third-color, #007bff);
+}
+
+.payment-option.selected {
+  border-color: var(--main-color, #0056b3); /* لون التحديد */
+  background-color: var(--bg-selected, #f0f8ff);
+  box-shadow: 0 0 5px rgba(var(--main-color-rgb), 0.2);
+}
+
+.payment-option .icon {
+  color: var(--main-color, #007bff);
+}
+
+/* تنسيق نموذج البطاقة */
+.credit-card-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color);
+}
+
+.card-form-area .form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.card-form-area .form-row .form-group {
+  flex: 1;
+}
+
+.card-submit {
+  margin-top: 10px;
+  width: 100%; /* جعل زر الإرسال يأخذ العرض الكامل للنموذج */
+}
+
+.non-card-navigation {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end; /* لجعله يتطابق مع مكان زر البطاقة */
+}
+
+/* تنسيق زر العودة لأسفل الصفحة */
+.form-navigation {
+  /* تنسيق flex-end لزر العودة ليبقى في الأسفل */
+  justify-content: flex-start !important;
+  border-top: 1px solid var(--border-color);
+  padding-top: 20px;
+}

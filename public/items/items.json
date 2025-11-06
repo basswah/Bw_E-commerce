@@ -1,0 +1,29 @@
+[
+  {
+    "id": "C1",
+    "name": "Rang Rover",
+    "brand": "Land Rover",
+    "price": 5000,
+    "prevPrice": 6000,
+    "Rate": "4.5",
+    "img": "/images/rangRover.png"
+  },
+  {
+    "id": "C2",
+    "name": "BMW X5",
+    "brand": "BMW",
+    "price": 7000,
+    "prevPrice": 8000,
+    "Rate": "4",
+    "img": "/images/bmw_x5.png"
+  },
+  {
+    "id": "C3",
+    "name": "mercedes gle",
+    "brand": "mercedes",
+    "price": 5500,
+    "prevPrice": 7000,
+    "Rate": "3.5",
+    "img": "/images/mercedes_gle.png"
+  }
+]

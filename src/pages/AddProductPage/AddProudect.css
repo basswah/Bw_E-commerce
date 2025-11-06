@@ -1,0 +1,96 @@
+/* src/pages/NewProductPage/NewProductPage.css */
+
+.new-product-page-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: var(--secondary-color); /* لون الخلفية من سمة المشروع */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  direction: rtl; /* دعم الاتجاه من اليمين لليسار */
+}
+
+.page-title {
+  text-align: center;
+  color: var(--text-color);
+  margin-bottom: 30px;
+  font-size: 24px;
+  border-bottom: 2px solid var(--third-color); /* استخدام لون التمييز */
+  padding-bottom: 10px;
+}
+
+.product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  color: var(--main-color);
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.product-form input[type="text"],
+.product-form input[type="number"],
+.product-form textarea,
+.product-form .select-field {
+  padding: 12px;
+  border: 1px solid var(--border-color, #ccc);
+  border-radius: 6px;
+  background-color: var(--bg-input, #fff);
+  color: var(--text-color);
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.product-form input:focus,
+.product-form textarea:focus,
+.product-form .select-field:focus {
+  outline: none;
+  border-color: var(--main-color);
+  box-shadow: 0 0 0 3px rgba(var(--main-color-rgb), 0.2);
+}
+
+.product-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* نمط الإدخال عند وجود خطأ */
+.input-error {
+  border-color: #e74c3c !important;
+}
+
+.error-message {
+  color: #e74c3c;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.product-form button {
+  padding: 15px;
+  background-color: var(--main-color); /* استخدام لون التمييز الرئيسي */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+.product-form button:hover:not(:disabled) {
+  background-color: #0056b3; /* تظليل خفيف عند المرور */
+}
+
+.product-form button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}

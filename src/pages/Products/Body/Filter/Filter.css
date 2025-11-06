@@ -1,0 +1,71 @@
+.filter {
+  background-color: var(--second-color);
+  width: 20vw;
+  height: fit-content;
+  color: var(--text-color);
+}
+
+.filter-box {
+  padding: 30px 20px;
+  border-radius: 15px;
+}
+
+.bar {
+  width: 80%;
+  margin: 5px;
+  height: 2px;
+  background-color: var(--background-color);
+}
+
+.categories-box {
+  width: 200px;
+  margin: 10px 0;
+}
+
+.categories-options {
+  width: 18vw;
+}
+
+.active {
+  background-color: var(--background-color);
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+}
+
+.brand-option {
+  margin: 5px 0;
+  display: flex;
+  gap: 5px;
+}
+
+.brand input {
+  width: fit-content;
+  margin: 2px 0;
+}
+
+.price-input {
+  width: 50%;
+}
+
+.price-input input {
+  width: 100%;
+  height: 20px;
+  outline: 0;
+  border: 1px solid var(--background-color);
+  border-radius: 5px;
+  padding: 0 4px;
+}
+
+.price-range-boxs {
+    display: flex;
+    gap: 2px;
+}
+ 
+.price-input input:hover,
+.price-input input:focus {
+    border: 1px solid var(--third-color);
+}

@@ -1,0 +1,14 @@
+.options {
+    position: absolute;
+
+    z-index: 1000;
+    background-color: var(--second-color);
+    border-radius: 5px;
+    
+}
+
+.options div {
+  padding: 5px;
+  margin: 0;
+  cursor: pointer;
+}

@@ -1,0 +1,91 @@
+/* src/pages/CheckoutPage/Steps/Payment.css (أنماط PayPal.tsx) */
+
+/* === المنطقة الحاوية لنموذج PayPal === */
+.paypal-form-area {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color, #eee);
+  background-color: var(--secondary-color, #f9f9f9);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* === نموذج تسجيل الدخول لـ PayPal === */
+.paypal-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* === أنماط الحقول (تعيد استخدام الأنماط العامة للـ form-group) === */
+.paypal-login-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.paypal-login-form label {
+  font-size: 14px;
+  color: var(--text-color-secondary, #555);
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.paypal-login-form input[type="email"],
+.paypal-login-form input[type="password"] {
+  padding: 10px;
+  border: 1px solid var(--border-color, #ccc);
+  border-radius: 4px;
+  background-color: var(--bg-input, #fff);
+  color: var(--text-color, #333);
+  transition: border-color 0.3s;
+  font-size: 16px;
+}
+
+.paypal-login-form input:focus {
+  border-color: var(--main-color, #007bff);
+  outline: none;
+  box-shadow: 0 0 0 1px var(--main-color, #007bff);
+}
+
+.paypal-login-form .input-error {
+  border-color: #e74c3c !important;
+}
+
+/* === زر الإرسال والمتابعة === */
+.paypal-submit {
+  width: 100%;
+  padding: 12px 25px;
+  margin-top: 10px;
+  background-color: var(--main-color, #007bff);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.paypal-submit:hover:not(:disabled) {
+  background-color: #004d99;
+}
+
+.paypal-submit:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.forgot-password-link {
+  text-align: center;
+  font-size: 14px;
+  margin-top: -5px;
+}
+
+.forgot-password-link a {
+  color: var(--main-color, #007bff);
+  text-decoration: none;
+}
+
+.forgot-password-link a:hover {
+  text-decoration: underline;
+}
